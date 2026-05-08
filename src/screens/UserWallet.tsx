@@ -195,6 +195,8 @@ export default function UserWallet() {
   const [amount, setAmount] = useState<number>(0);
   const [currency, setCurrency] = useState<"NGN" | "USD">("NGN");
   const [message, setMessage] = useState<string | null>(null);
+
+  console.log(message)
   const [isError, setIsError] = useState<boolean>(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [showBalance, setShowBalance] = useState<boolean>(() => {

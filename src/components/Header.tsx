@@ -133,8 +133,8 @@ export default function Header() {
               <div className="hidden sm:block">
                 <Link to="/">
                   <h1 className="text-lg font-bold text-white tracking-tight">
-                    {/* Salvation Ministries */}
-                    GreatVitor
+                    Salvation Ministries
+                    {/* GreatVitor */}
                     <span className="block text-yellow-400 text-sm">Digital Library</span>
                   </h1>
                 </Link>

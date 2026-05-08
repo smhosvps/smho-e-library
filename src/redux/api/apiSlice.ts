@@ -3,7 +3,7 @@ import { RootState } from "../store/store";
 
 export const api = createApi({
   baseQuery: fetchBaseQuery({
-    baseUrl: "http://localhost:9900/api/v1/",
+    baseUrl: "https://api-greatvictor.smhosapps.org/api/v1/",
     // baseUrl: `https://smhosapp-api.smhosapps.org/api/v1/`,
     prepareHeaders: (headers, { getState }) => {
       const token = (getState() as RootState).auth.token;

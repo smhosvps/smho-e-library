@@ -118,7 +118,8 @@ export default function UserLayout({ children }: LayoutProps) {
             <LibraryBig className="w-8 h-8 text-yellow-400" />
             <div>
               <h1 className="text-lg font-bold text-white tracking-tight">
-                GreatVictor
+                {/* GreatVictor */}
+                 Salvation Ministries
               </h1>
               <p className="text-xs text-yellow-400/80 font-medium">
                 Digital Library

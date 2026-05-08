@@ -8,6 +8,8 @@ import {
   Send,
   Shield,
   LibraryBig,
+  Apple,
+  Play,
 } from "lucide-react";
 import { useState } from "react";
 import { useAddNewsletterMutation } from "@/redux/features/newsletter/newsletterApi";
@@ -125,7 +127,7 @@ export default function Footer() {
           fill="currentColor"
           viewBox="0 0 24 24"
         >
-          <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.896 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 10.692 6.33 6.33 0 0 0 10.857-4.424V8.687a8.182 8.182 0 0 0 4.773 1.526V6.79a4.831 4.831 0 0 1-1.003-.104z" />
+          <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.895 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 10.692 6.33 6.33 0 0 0 10.857-4.424V8.687a8.182 8.182 0 0 0 4.773 1.526V6.79a4.831 4.831 0 0 1-1.003-.104z" />
         </svg>
       </a>
       {/* X (Twitter) */}
@@ -162,8 +164,8 @@ export default function Footer() {
                 <LibraryBig className="w-8 h-8 text-yellow-400" />
                 <div>
                   <h1 className="text-lg font-bold text-white tracking-tight">
-                    {/* Salvation Ministries */}
-                    GreatVictor
+                    Salvation Ministries
+                    {/* GreatVictor */}
                   </h1>
                   <p className="text-xs text-yellow-400/80 font-medium">
                     Digital Library
@@ -269,6 +271,46 @@ export default function Footer() {
                 </div>
               </li>
             </ul>
+          </div>
+        </div>
+
+        {/* 🔥 NEW: App Download Section (iOS & Android) */}
+        <div className="mb-12 bg-[#1b2e39]/50 rounded-2xl p-6 md:p-8 border border-gray-700 text-center">
+          <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
+            Get the SMHOS <span className="text-yellow-400">E‑library App</span>
+          </h3>
+          <p className="text-gray-300 max-w-2xl mx-auto mb-8">
+            Access thousands of faith‑based ebooks, sermons, and resources on the go.
+            Download now for iOS or Android.
+          </p>
+          <div className="flex flex-col sm:flex-row justify-center gap-5">
+            {/* App Store Button (iOS) */}
+            <a
+              href="https://apps.apple.com/app/idXXXXXX" // 🔁 Replace with your actual App Store URL
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center justify-center gap-3 px-6 py-3 bg-gray-900 hover:bg-gray-800 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg"
+            >
+              <Apple className="w-7 h-7 text-white" />
+              <div className="text-left">
+                <p className="text-xs text-gray-400">Download on the</p>
+                <p className="text-lg font-semibold text-white">App Store</p>
+              </div>
+            </a>
+
+            {/* Google Play Button (Android) */}
+            <a
+              href="https://play.google.com/store/apps/details?id=com.smhos.elibrary" // 🔁 Replace with your actual Google Play URL
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center justify-center gap-3 px-6 py-3 bg-green-800/80 hover:bg-green-700 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg"
+            >
+              <Play className="w-7 h-7 text-white" />
+              <div className="text-left">
+                <p className="text-xs text-gray-200">Get it on</p>
+                <p className="text-lg font-semibold text-white">Google Play</p>
+              </div>
+            </a>
           </div>
         </div>
 

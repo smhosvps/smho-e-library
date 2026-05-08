@@ -1,4 +1,3 @@
-'use client';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import { useGetAuthorByIdQuery, useGetAuthorBooksQuery } from '@/redux/features/authorApi/authorApi';

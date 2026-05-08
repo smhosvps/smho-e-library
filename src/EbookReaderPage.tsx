@@ -338,7 +338,7 @@ export default function EbookReaderPage() {
     localStorage.setItem(`offline_queue_${id}`, JSON.stringify(offlineQueue));
   }, [highlights, bookmarks, offlineQueue, id]);
 
-  const saveReadingPosition = useCallback(
+  const saveReadingPosition:any = useCallback(
     async (manualSave = false) => {
       if (!contentRef.current || !ebook || !id) return;
       const newPosition: ReadingPosition = {
